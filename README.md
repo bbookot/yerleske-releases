@@ -65,6 +65,8 @@ Bu sayfalar herkese açıktır: **adını, öğrenci numaranı, OBS şifreni vey
 
 ## Gizlilik
 
+Uygulamayı ilk açtığında Kullanım Koşulları ve KVKK Aydınlatma Metni gösterilir; ikisine de sonradan Ayarlar → Yasal bölümünden ulaşabilirsin. Kısaca:
+
 - OBS giriş bilgilerin yalnızca telefonunda şifreli olarak saklanır.
 - Notların hiçbir sunucuya gönderilmez.
 - Uygulama güncelleme kontrolü için bu deponun herkese açık sürüm listesini okur. Bu sırada senden hiçbir bilgi gönderilmez.
