@@ -10,6 +10,43 @@ Bu depoda yalnızca hazır APK dosyaları bulunur. Kaynak kod ayrı ve özel bir
 2. Dosyayı aç. Android bilinmeyen kaynaklardan kurulum izni isterse izin ver.
 3. Önceki sürümün üstüne kur. Uygulamayı kaldırmana gerek yok; notların ve ayarların korunur.
 
+## Widget'lar
+
+Ana ekrana boş bir yere uzun basıp **Widget'lar → Yerleşke** yolundan eklenir. Widget'lar yalnızca telefonda kayıtlı veriyi gösterir; kendi başlarına OBS kontrolü başlatmazlar, not kontrolünden sonra kendiliğinden yenilenirler.
+
+### Notlar widget'ı (Lavanta Kart)
+
+- Varsayılan boyutu 2×2'dir, 2×4'e kadar büyütülebilir.
+- Notu en son açıklanan ders her zaman en üstte görünür.
+- Her ders kartında sınav kutucukları bulunur (V1 · V2 · F).
+  - Açıklanmamış not `—` olarak görünür.
+  - Girilmeyen sınav `G` olarak görünür.
+  - Değişen not `70 → 82` biçiminde gösterilir.
+- Yeni gelen not, uygulamada Notlar sayfasını açana kadar parlayan bir işaretle belirtilir.
+- Dokununca Notlar sayfası açılır.
+- **Ayarlar → Not widget'ı ayarları** ekranında şunlar canlı önizlemeyle ayarlanır:
+  - Renk teması, arka plan saydamlığı ve yazı boyutu
+  - Yeni not işareti ve sınıf ortalaması
+  - Açıklanmamış sınavları gizleme
+  - Son kontrol saati ve ders adı kısaltması
+
+### Yemek widget'ı
+
+- Varsayılan boyutu 4×2'dir, yatayda ve dikeyde büyütülüp küçültülebilir.
+- YTÜ SKS öğrenci yemek menüsünden öğle ve akşam yemeklerini gösterir.
+  - Normal ya da vejetaryen menü seçilebilir.
+  - Liste sığmazsa widget içinde kaydırılabilir.
+- Hafta sonu ve resmî tatillerde bir sonraki hizmet gününü gösterir.
+- Widget eklendiğinde menü 6 saatte bir kendiliğinden yenilenir.
+- Dokununca uygulamada Yemek sayfası açılır.
+- **Ayarlar → Yemek menüsü → Yemek widget'ı ayarları** ekranında şunlar ayarlanır:
+  - Görünüm modu ve renk paleti
+  - Yıldız stili ve belirginliği
+  - Arka plan saydamlığı ve yazı boyutu
+  - Menü türü
+  - Saate göre tek öğün gösterme
+  - Kalori bilgileri, servis saatleri ve son yenileme zamanı
+
 ## Kurulumdan sonra verilmesi gereken izinler
 
 Not kontrolünün arka planda zamanında yapılması ve bildirimlerin gelmesi için bu ayarları bir kez yap:
