@@ -57,6 +57,12 @@ Not kontrolünün arka planda zamanında yapılması ve bildirimlerin gelmesi i�
 
 Her sürümde `SHA256SUMS.txt` dosyası bulunur. İndirdiğin dosyanın değiştirilmediğini bu özetle kontrol edebilirsin.
 
+## Geri bildirim
+
+Hata bildirmek veya öneride bulunmak için [Issues → New issue](../../issues/new/choose) sayfasını kullan. Uygulamada **Ayarlar → Geri bildirim gönder** de seni buraya getirir. Gönderim için bir GitHub hesabı gerekir; geliştiricinin kişisel iletişim bilgileri paylaşılmaz.
+
+Bu sayfalar herkese açıktır: **adını, öğrenci numaranı, OBS şifreni veya notlarını yazma.** Ders programı okunamıyorsa uygulamadaki **Hatayı paylaş** metnini yapıştırman yeterli; o metin kişisel bilgi içermez.
+
 ## Gizlilik
 
 - OBS giriş bilgilerin yalnızca telefonunda şifreli olarak saklanır.

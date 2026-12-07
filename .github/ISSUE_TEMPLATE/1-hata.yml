@@ -1,0 +1,49 @@
+name: Hata bildir
+description: Uygulamada bir şey çalışmıyor veya yanlış görünüyor.
+title: "[Hata] "
+labels: ["hata"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Bu sayfa herkese açıktır. **Adını, öğrenci numaranı, OBS şifreni, notlarını veya ekran görüntüsünde bunları paylaşma.**
+        Ders programı okunamıyorsa uygulamadaki **Hatayı paylaş** metnini yapıştırman yeterli; o metin kişisel bilgi içermez.
+  - type: input
+    id: version
+    attributes:
+      label: Uygulama sürümü
+      description: Ayarlar sayfasının en üstünde yazar.
+      placeholder: "0.2.4-yerleske"
+    validations:
+      required: true
+  - type: input
+    id: phone
+    attributes:
+      label: Telefon ve Android sürümü
+      placeholder: "Samsung Galaxy S25, Android 16"
+  - type: dropdown
+    id: area
+    attributes:
+      label: Hangi bölüm?
+      options:
+        - Notlar ve not kontrolü
+        - Bildirimler
+        - Ders programı
+        - Yemek menüsü
+        - Not hesaplama
+        - Widget
+        - Diğer
+    validations:
+      required: true
+  - type: textarea
+    id: what
+    attributes:
+      label: Ne oldu, ne bekliyordun?
+      description: Adım adım anlatırsan sorunu daha hızlı buluruz.
+    validations:
+      required: true
+  - type: textarea
+    id: report
+    attributes:
+      label: "Hatayı paylaş metni (varsa)"
+      render: text
