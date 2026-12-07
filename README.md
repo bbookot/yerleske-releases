@@ -68,3 +68,6 @@ Bu sayfalar herkese açıktır: **adını, öğrenci numaranı, OBS şifreni vey
 - OBS giriş bilgilerin yalnızca telefonunda şifreli olarak saklanır.
 - Notların hiçbir sunucuya gönderilmez.
 - Uygulama güncelleme kontrolü için bu deponun herkese açık sürüm listesini okur. Bu sırada senden hiçbir bilgi gönderilmez.
+- Yemek menüsü sks.yildiz.edu.tr adresinden alınır. Bu sırada kişisel bilgi gönderilmez.
+- Girişteki doğrulama görseli telefonda Google ML Kit ile okunur, görsel hiçbir yere gönderilmez. ML Kit kütüphanesi kendi performans ve kullanım istatistiklerini Google'a gönderebilir; bu istatistikler geliştiriciye ulaşmaz.
+- Uygulamada reklam veya analiz aracı yoktur. Bağlanılan her sunucuya, her internet isteğinde olduğu gibi IP adresin ulaşır.
