@@ -10,6 +10,8 @@ Bu depoda yalnızca hazır APK dosyaları bulunur. Kaynak kod ayrı ve özel bir
 2. Dosyayı aç. Android bilinmeyen kaynaklardan kurulum izni isterse izin ver.
 3. Önceki sürümün üstüne kur. Uygulamayı kaldırmana gerek yok; notların ve ayarların korunur.
 
+0.2.6 ve sonrasında yeni sürüm çıkınca uygulama sorar; **İndir**e dokunursan dosya uygulamanın içinde iner ve doğrulanır. İlk seferde Android "Bilinmeyen uygulamaları yükle" izni ister; bu izin yalnızca Yerleşke'nin kendi güncellemeleri içindir. Kurulumdan önce Android her seferinde **Yükle** onayını sorar.
+
 ## Widget'lar
 
 Ana ekrana boş bir yere uzun basıp **Widget'lar → Yerleşke** yolundan eklenir. Widget'lar yalnızca telefonda kayıtlı veriyi gösterir; kendi başlarına OBS kontrolü başlatmazlar, not kontrolünden sonra kendiliğinden yenilenirler.
@@ -61,7 +63,7 @@ Her sürümde `SHA256SUMS.txt` dosyası bulunur. İndirdiğin dosyanın değişt
 
 Hata bildirmek veya öneride bulunmak için [Issues → New issue](../../issues/new/choose) sayfasını kullan. Uygulamada **Ayarlar → Geri bildirim gönder** de seni buraya getirir. Gönderim için bir GitHub hesabı gerekir; geliştiricinin kişisel iletişim bilgileri paylaşılmaz.
 
-Bu sayfalar herkese açıktır: **adını, öğrenci numaranı, OBS şifreni veya notlarını yazma.** Ders programı okunamıyorsa uygulamadaki **Hatayı paylaş** metnini yapıştırman yeterli; o metin kişisel bilgi içermez.
+Bu sayfalar herkese açıktır: **adını, öğrenci numaranı, OBS şifreni veya notlarını yazma.** Ders programı ya da not sayfası okunamıyorsa uygulamadaki **Hatayı paylaş** metnini yapıştırman yeterli; o metin kişisel bilgi içermez.
 
 ## Gizlilik
 
@@ -69,7 +71,7 @@ Uygulamayı ilk açtığında Kullanım Koşulları ve KVKK Aydınlatma Metni g�
 
 - OBS giriş bilgilerin yalnızca telefonunda şifreli olarak saklanır.
 - Notların hiçbir sunucuya gönderilmez.
-- Uygulama güncelleme kontrolü için bu deponun herkese açık sürüm listesini okur. Bu sırada senden hiçbir bilgi gönderilmez.
+- Uygulama güncelleme kontrolü için bu deponun herkese açık sürüm listesini okur. **İndir**e dokunursan APK dosyası da yalnızca GitHub'dan indirilir ve kurulmadan önce özeti, imzası ve sürümü kontrol edilir. Bu sırada senden hiçbir bilgi gönderilmez.
 - Yemek menüsü sks.yildiz.edu.tr adresinden alınır. Bu sırada kişisel bilgi gönderilmez.
 - Girişteki doğrulama görseli telefonda Google ML Kit ile okunur, görsel hiçbir yere gönderilmez. ML Kit kütüphanesi kendi performans ve kullanım istatistiklerini Google'a gönderebilir; bu istatistikler geliştiriciye ulaşmaz.
 - Uygulamada reklam veya analiz aracı yoktur. Bağlanılan her sunucuya, her internet isteğinde olduğu gibi IP adresin ulaşır.
